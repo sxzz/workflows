@@ -5,7 +5,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.16.1",
+      "version": "12.25.1",
       "onFail": "download"
     }
   },
@@ -18,9 +18,9 @@
   },
   "devDependencies": {
     "@sxzz/eslint-config": "^8.9.2",
-    "@sxzz/prettier-config": "^2.3.3",
-    "eslint": "^10.14.0",
-    "prettier": "^3.9.10"
+    "@sxzz/prettier-config": "^2.4.0",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.1"
   },
   "prettier": "@sxzz/prettier-config"
 }
