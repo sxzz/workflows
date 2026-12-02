@@ -50,6 +50,7 @@ runs:
         cache: ${{ inputs.cache == 'true' && inputs.package-manager || '' }}
         package-manager-cache: ${{ inputs.cache }}
         registry-url: 'https://registry.npmjs.org'
+        allow-alpha: ${{ startsWith(inputs.node-version, '27') }}
 
     - name: Install dependencies
       shell: bash
