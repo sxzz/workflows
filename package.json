@@ -17,7 +17,7 @@
     "test": "echo skip test"
   },
   "devDependencies": {
-    "@sxzz/eslint-config": "^8.9.2",
+    "@sxzz/eslint-config": "^9.0.0",
     "@sxzz/prettier-config": "^2.4.0",
     "eslint": "^10.16.0",
     "prettier": "^3.10.1"
