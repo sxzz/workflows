@@ -5,22 +5,20 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.25.1",
+      "version": "12.30.1",
       "onFail": "download"
     }
   },
   "scripts": {
     "lint": "eslint .",
-    "format": "prettier --write .",
+    "format": "oxfmt",
     "typecheck": "echo skip typecheck",
     "build": "echo skip build",
     "test": "echo skip test"
   },
   "devDependencies": {
-    "@sxzz/eslint-config": "^8.9.2",
-    "@sxzz/prettier-config": "^2.4.0",
-    "eslint": "^10.16.0",
-    "prettier": "^3.10.1"
-  },
-  "prettier": "@sxzz/prettier-config"
+    "@sxzz/eslint-config": "^9.1.0",
+    "eslint": "^10.17.0",
+    "oxfmt": "^0.84.0"
+  }
 }
